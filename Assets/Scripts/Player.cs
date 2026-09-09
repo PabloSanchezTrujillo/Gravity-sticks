@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class Player : MonoBehaviour
 {
@@ -9,10 +10,14 @@ public class Player : MonoBehaviour
 
     private float _nextTimeToShoot = 0f;
     private Queue<GameObject> _missilesQueue;
+    private PlayerInput _input;
 
     private void Start()
     {
         _missilesQueue = missilesSet.MissilesQueue;
+        _input = GetComponent<PlayerInput>();
+        
+        // _input.
     }
 
     // Update is called once per frame

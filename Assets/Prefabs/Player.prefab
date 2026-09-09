@@ -44,6 +44,8 @@ GameObject:
   - component: {fileID: 7718259080799873689}
   - component: {fileID: 8539746512296144131}
   - component: {fileID: 2004275949040611477}
+  - component: {fileID: 1371838153800238674}
+  - component: {fileID: 379397996742733739}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -212,6 +214,51 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a411a3c4b8bfb5146a06bccfd6c5ebd7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player
-  fireRate: 5
+  fireRate: 2
   firePoint: {fileID: 4796553778316951554}
   missilesSet: {fileID: 0}
+--- !u!114 &1371838153800238674
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8188571219179108060}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 62899f850307741f2a39c98a8b639597, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.InputSystem::UnityEngine.InputSystem.PlayerInput
+  m_Actions: {fileID: -944628639613478452, guid: 69b97329431207c4daa23b08c3d23587, type: 3}
+  m_NotificationBehavior: 0
+  m_UIInputModule: {fileID: 0}
+  m_DeviceLostEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  m_DeviceRegainedEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  m_ControlsChangedEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  m_ActionEvents: []
+  m_NeverAutoSwitchControlSchemes: 0
+  m_DefaultControlScheme: KeyboardMouse
+  m_DefaultActionMap: PlayerMovement
+  m_SplitScreenIndex: -1
+  m_Camera: {fileID: 0}
+--- !u!114 &379397996742733739
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8188571219179108060}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ed0cbaf45d8e594ba4a32f810c2a708, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
+  movementAction: {fileID: -7588323040098843423, guid: 69b97329431207c4daa23b08c3d23587, type: 3}
+  speed: 5
+  mainCamera: {fileID: 0}

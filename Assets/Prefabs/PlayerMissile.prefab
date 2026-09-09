@@ -181,7 +181,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2f7285b97e789b44f84f6492a10902f8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MissileBehaviour
-  speed: 2
+  speed: 6
 --- !u!1 &7660586759920599941
 GameObject:
   m_ObjectHideFlags: 0
