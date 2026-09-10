@@ -17,7 +17,7 @@
                     "priority": 0
                 },
                 {
-                    "name": "GravityVoid",
+                    "name": "AttractionVoid",
                     "type": "Button",
                     "id": "dfcd04cf-c5d1-4d23-9bd8-4266fa1d54fa",
                     "expectedControlType": "",
@@ -27,7 +27,7 @@
                     "priority": 0
                 },
                 {
-                    "name": "AntigravityVoid",
+                    "name": "RepulsionVoid",
                     "type": "Button",
                     "id": "d0ead6a0-3ae5-4b78-abc2-854fd9c948ea",
                     "expectedControlType": "",
@@ -100,7 +100,7 @@
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "GravityVoid",
+                    "action": "AttractionVoid",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
@@ -111,7 +111,7 @@
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "AntigravityVoid",
+                    "action": "RepulsionVoid",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }

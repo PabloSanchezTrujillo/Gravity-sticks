@@ -16,6 +16,6 @@ public class MissileBehaviour : MonoBehaviour
 
     private void FixedUpdate()
     {
-        _rigidbody.MovePosition(_rigidbody.position + (Vector2)transform.up * (speed * Time.fixedDeltaTime));
+        _rigidbody.linearVelocity = (Vector2)transform.up * speed;
     }
 }

@@ -26,7 +26,6 @@ public class PlayerMovement : MonoBehaviour
         if (movementAction.action.enabled)
         {
             RotateTowardsMouse();
-            // _transform.LookAt(Mouse.current.position.ReadValue());
         }
     }
 
@@ -54,7 +53,7 @@ public class PlayerMovement : MonoBehaviour
         float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
 
         // 5. Aplicar la rotación
-        // NOTA: Resta 90f si el frente del Sprite apunta hacia Arriba (eje Y)
+        // NOTA: Restar 90 si el frente del Sprite apunta hacia Arriba (eje Y)
         transform.rotation = Quaternion.Euler(0f, 0f, angle - 90f);
     }
 }
