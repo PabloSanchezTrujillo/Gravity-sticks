@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 1817080410529281562}
   - component: {fileID: 2529428986849497542}
   - component: {fileID: 3505970848943578625}
+  - component: {fileID: 1423294294234400209}
   m_Layer: 0
   m_Name: RedVortex_attraction
   m_TagString: Untagged
@@ -157,3 +158,24 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &1423294294234400209
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7532273674899842257}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5e8aeb983ca13248afde49135a05cf8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VortexBehaviour
+  lifeTime: 3
+  maxForce: 100
+  minForce: 40
+  maxDrag: 50
+  maxTurnAngle: 45
+  rotationSpeed: 3
+  forceMode: 0
+  gravityMode: 0
+  vortexSet: {fileID: 0}

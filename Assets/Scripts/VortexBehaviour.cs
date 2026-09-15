@@ -1,5 +1,7 @@
 using System;
+using System.Collections;
 using System.Transactions;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.Rendering;
 
@@ -14,6 +16,7 @@ public class VortexBehaviour : MonoBehaviour
     [SerializeField] private float rotationSpeed = 3f;
     [SerializeField] private ForceMode2D forceMode = ForceMode2D.Force;
     [SerializeField] private GravityMode gravityMode = GravityMode.Attract;
+    [SerializeField] private VortexSet vortexSet;
 
     public enum GravityMode
     {
@@ -29,6 +32,20 @@ public class VortexBehaviour : MonoBehaviour
     {
         _vortexCollider = GetComponent<CircleCollider2D>();
         _vortexRadius = _vortexCollider.radius * Mathf.Max(transform.localScale.x, transform.localScale.y);
+    }
+
+    private void OnEnable()
+    {
+        StartCoroutine(Autodestroy());
+    }
+
+    private IEnumerator Autodestroy()
+    {
+        yield return new WaitForSeconds(lifeTime);
+        
+        gameObject.SetActive(false);
+        gameObject.transform.position = vortexSet.transform.position;
+        vortexSet.VortexQueue.Enqueue(gameObject);
     }
 
     private void OnTriggerStay2D(Collider2D other)
