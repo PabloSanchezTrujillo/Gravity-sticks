@@ -10,11 +10,10 @@ public class MapLimitBehaviour : MonoBehaviour
     
     private void OnTriggerExit2D(Collider2D other)
     {
-        if (other.CompareTag("Missile"))
+        if (other.CompareTag("Missile") && 
+            other.gameObject.TryGetComponent(out MissileBehaviour missile))
         {
-            other.transform.position = missilesPool.position;
-            other.gameObject.SetActive(false);
-            missilesSet.MissilesQueue.Enqueue(other.gameObject);
+            missile.ReturnToPool();
         }
     }
 }

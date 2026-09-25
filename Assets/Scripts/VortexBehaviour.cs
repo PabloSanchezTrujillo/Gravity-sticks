@@ -39,13 +39,18 @@ public class VortexBehaviour : MonoBehaviour
         StartCoroutine(Autodestroy());
     }
 
+    private void ReturnToPool()
+    {
+        gameObject.SetActive(false);
+        gameObject.transform.position = vortexSet.transform.position;
+        vortexSet.VortexQueue.Enqueue(gameObject);
+    }
+
     private IEnumerator Autodestroy()
     {
         yield return new WaitForSeconds(lifeTime);
         
-        gameObject.SetActive(false);
-        gameObject.transform.position = vortexSet.transform.position;
-        vortexSet.VortexQueue.Enqueue(gameObject);
+        ReturnToPool();
     }
 
     private void OnTriggerStay2D(Collider2D other)
