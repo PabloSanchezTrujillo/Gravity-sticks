@@ -8,7 +8,7 @@ public class FollowingEnemyBehaviour : MonoBehaviour
     [SerializeField] private float speed;
     [SerializeField] private float maxSpeed;
     [SerializeField] private ParticleSystem explosionVFX;
-    [SerializeField] private Transform enemiesSpawnerSet;
+    [SerializeField] private Transform enemiesSpawnerPool;
     [SerializeField] private EnemiesSpawner enemiesSpawner;
     
     private Rigidbody2D _rigidbody2D;
@@ -57,7 +57,7 @@ public class FollowingEnemyBehaviour : MonoBehaviour
     public void ReturnToPool()
     {
         gameObject.SetActive(false);
-        transform.position = enemiesSpawnerSet.position;
+        transform.position = enemiesSpawnerPool.position;
         enemiesSpawner.FollowingEnemiesQueue.Enqueue(gameObject);
     }
 }
