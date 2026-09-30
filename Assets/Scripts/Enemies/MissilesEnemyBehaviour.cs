@@ -16,7 +16,7 @@ public class MissilesEnemyBehaviour : MonoBehaviour
 
     private Queue<GameObject> _missilesQueue;
     private float _nextTimeToShoot;
-    private bool enableAutoShoot = false;
+    private bool _enableAutoShoot = false;
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -42,20 +42,16 @@ public class MissilesEnemyBehaviour : MonoBehaviour
             float t = elapsedTime / duration;
             transform.position = Vector3.Lerp(startPosition, targetDestination, t);
             
-            // float targetAngle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg - 90f;
-            // Quaternion targetRotation = Quaternion.Euler(0f, 0f, targetAngle);
-            // transform.rotation = Quaternion.Slerp(transform.rotation, targetRotation, Time.deltaTime * rotationSpeed);
-
             yield return null; 
         }
 
-        enableAutoShoot = true;
+        _enableAutoShoot = true;
     }
 
     // Update is called once per frame
     void Update()
     {
-        if(enableAutoShoot)
+        if(_enableAutoShoot)
             AutoShoot();
     }
     

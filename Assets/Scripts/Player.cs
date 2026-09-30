@@ -18,7 +18,8 @@ public class Player : MonoBehaviour
     [SerializeField] private InputActionReference spawnRepulsionVortexAction;
     [SerializeField] private InputActionReference spawnAttractionVortexAction;
     [SerializeField] private Slider vortexCooldownBar;
-    
+
+    private int livesLeft = 3;
     private float _nextTimeToShoot = 0f;
     private Queue<GameObject> _missilesQueue;
     private Queue<GameObject> _blueVortexQueue;
@@ -111,5 +112,10 @@ public class Player : MonoBehaviour
             vortexCooldownBar.value = 0;
             _enableVortexSpawn = false;
         }
+    }
+
+    public void TakeDamage()
+    {
+        livesLeft--;
     }
 }
