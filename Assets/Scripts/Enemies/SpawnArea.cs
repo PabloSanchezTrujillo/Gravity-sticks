@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class SpawnArea : MonoBehaviour
 {
-    [SerializeField] private Vector2 areaSize = new Vector2(10, 10);
+    [SerializeField] private Vector2 areaSize;
 
     public Vector3 GetRandomSpawnPosition()
     {

@@ -39,7 +39,7 @@ public class EnemiesSpawner : MonoBehaviour
     {
         if (_spawnTimer.HasExpired)
         {
-            //SpawnFollowingEnemies();
+            SpawnFollowingEnemies();
         }
     }
 

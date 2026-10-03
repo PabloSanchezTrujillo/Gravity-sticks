@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 2165848885404655902}
   - component: {fileID: 3981338668696180659}
   - component: {fileID: 4479447495788299049}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: PlayerMissile
   m_TagString: Missile
   m_Icon: {fileID: 0}
@@ -196,7 +196,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2445631355876908833}
   - component: {fileID: 3367127019595014806}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Trail
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -349,6 +349,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Impact02
       objectReference: {fileID: 0}
+    - target: {fileID: 6192724089161036641, guid: e17d9a3f04750764c8c0a7a0461e4c3b, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 6192724089161036652, guid: e17d9a3f04750764c8c0a7a0461e4c3b, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -399,7 +403,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6192724089161036655, guid: e17d9a3f04750764c8c0a7a0461e4c3b, type: 3}
       propertyPath: lengthInSec
-      value: 0.3
+      value: 0.18
       objectReference: {fileID: 0}
     - target: {fileID: 6192724089161036655, guid: e17d9a3f04750764c8c0a7a0461e4c3b, type: 3}
       propertyPath: playOnAwake

@@ -1,11 +1,13 @@
 using System.Collections;
 using System.Collections.Generic;
+using Enemies;
 using Unity.Collections.Tests.CoreCLR.TestJobs;
 using UnityEngine;
 
-public class VortexEnemyBehaviour : MonoBehaviour
+public class VortexEnemyBehaviour : MonoBehaviour, IEnemy
 {
     [SerializeField] private float vortexFireRate;
+    [SerializeField] private int scoreValue;
     [SerializeField] private VortexSet blueVortexPool;
     [SerializeField] private VortexSet redVortexPool;
     [SerializeField] private Transform playerPosition;
@@ -14,6 +16,9 @@ public class VortexEnemyBehaviour : MonoBehaviour
     [SerializeField] private Transform enemiesSpawnerPool;
     [SerializeField] private EnemiesSpawner enemiesSpawner;
     [SerializeField] private SpawnArea spawnArea;
+    [SerializeField] private ParticleSystem explosion;
+    
+    public int Score { get => scoreValue; }
     
     private Queue<GameObject> _blueVortexQueue;
     private Queue<GameObject> _redVortexQueue;
@@ -78,11 +83,17 @@ public class VortexEnemyBehaviour : MonoBehaviour
             vortexToSpawn.SetActive(true);
         }
     }
-    
+
     public void ReturnToPool()
     {
+        InstantiateExplosion();
         gameObject.SetActive(false);
         transform.position = enemiesSpawnerPool.position;
         enemiesSpawner.MissilesEnemiesQueue.Enqueue(gameObject);
+    }
+
+    public void InstantiateExplosion()
+    {
+        Instantiate(explosion, transform.position, transform.rotation);
     }
 }

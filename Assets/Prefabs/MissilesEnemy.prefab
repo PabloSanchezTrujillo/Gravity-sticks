@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8733271869727471364}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: FirePoint
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -44,9 +44,9 @@ GameObject:
   - component: {fileID: 898499769285617121}
   - component: {fileID: 3642488751201466028}
   - component: {fileID: 4425493039905344793}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: MissilesEnemy
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -213,6 +213,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MissilesEnemy
   missilesFireRate: 2
+  scoreValue: 100
   missilesSet: {fileID: 0}
   firePoint: {fileID: 8733271869727471364}
   playerPosition: {fileID: 0}
@@ -220,3 +221,4 @@ MonoBehaviour:
   duration: 2
   enemiesSpawnerPool: {fileID: 0}
   enemiesSpawner: {fileID: 0}
+  explosion: {fileID: 0}

@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Runtime.CompilerServices;
+using TMPro;
 using Unity.Collections.Tests.CoreCLR.TestJobs;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -8,6 +9,7 @@ using UnityEngine.UI;
 
 public class Player : MonoBehaviour
 {
+    [SerializeField] private int LivesLeft = 3;
     [SerializeField] private float missilesFireRate = 5f;
     [SerializeField] private float vortexCooldown = 5f;
     [SerializeField] private Transform firePoint;
@@ -18,8 +20,8 @@ public class Player : MonoBehaviour
     [SerializeField] private InputActionReference spawnRepulsionVortexAction;
     [SerializeField] private InputActionReference spawnAttractionVortexAction;
     [SerializeField] private Slider vortexCooldownBar;
-
-    private int livesLeft = 3;
+    [SerializeField] private TextMeshProUGUI livesText;
+    
     private float _nextTimeToShoot = 0f;
     private Queue<GameObject> _missilesQueue;
     private Queue<GameObject> _blueVortexQueue;
@@ -33,6 +35,8 @@ public class Player : MonoBehaviour
         _blueVortexQueue = blueVortexSet.VortexQueue;
         _redVortexQueue = redVortexSet.VortexQueue;
         vortexCooldownBar.value = vortexCooldownBar.maxValue;
+        
+        livesText.text = LivesLeft.ToString();
     }
 
     // Update is called once per frame
@@ -116,6 +120,7 @@ public class Player : MonoBehaviour
 
     public void TakeDamage()
     {
-        livesLeft--;
+        LivesLeft--;
+        livesText.text = LivesLeft.ToString();
     }
 }

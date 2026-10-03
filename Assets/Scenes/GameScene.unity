@@ -256,6 +256,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 358494122}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
       objectReference: {fileID: 596015077}
@@ -338,6 +342,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 196980836}
+    - target: {fileID: 4479447495788299049, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
       propertyPath: m_Name
       value: EnemyMissile (7)
@@ -365,6 +373,92 @@ GameObject:
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6623628609952034286, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
   m_PrefabInstance: {fileID: 199958517}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &33135519
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 873455062}
+    m_Modifications:
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 9.71
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4425493039905344793, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: explosion
+      value: 
+      objectReference: {fileID: 7789647500557626074, guid: baa0daefc9eddb54d8b32785f4077e06, type: 3}
+    - target: {fileID: 4425493039905344793, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: missilesSet
+      value: 
+      objectReference: {fileID: 281516726}
+    - target: {fileID: 4425493039905344793, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: enemiesSpawner
+      value: 
+      objectReference: {fileID: 858795048}
+    - target: {fileID: 4425493039905344793, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: playerPosition
+      value: 
+      objectReference: {fileID: 467046891}
+    - target: {fileID: 4425493039905344793, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: enemiesSpawnerPool
+      value: 
+      objectReference: {fileID: 873455062}
+    - target: {fileID: 8774683106585480690, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_Name
+      value: MissilesEnemy (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8774683106585480690, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+--- !u!4 &33135520 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+  m_PrefabInstance: {fileID: 33135519}
   m_PrefabAsset: {fileID: 0}
 --- !u!198 &41407408 stripped
 ParticleSystem:
@@ -515,6 +609,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 358494122}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
       objectReference: {fileID: 980522399}
@@ -629,6 +727,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 358494122}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
       objectReference: {fileID: 258331455}
@@ -711,6 +813,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 196980836}
+    - target: {fileID: 4479447495788299049, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
       propertyPath: m_Name
       value: EnemyMissile (12)
@@ -826,6 +932,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 196980836}
+    - target: {fileID: 4479447495788299049, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
       propertyPath: m_Name
       value: EnemyMissile (1)
@@ -905,6 +1015,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 358494122}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
@@ -1138,6 +1252,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 196980836}
+    - target: {fileID: 4479447495788299049, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
       propertyPath: m_Name
       value: EnemyMissile (13)
@@ -1217,6 +1335,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 196980836}
+    - target: {fileID: 4479447495788299049, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
       propertyPath: m_Name
       value: EnemyMissile (9)
@@ -1385,6 +1507,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 55320499}
     m_Modifications:
     - target: {fileID: 1247109518942718501, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
+      propertyPath: explosion
+      value: 
+      objectReference: {fileID: 7789647500557626074, guid: baa0daefc9eddb54d8b32785f4077e06, type: 3}
+    - target: {fileID: 1247109518942718501, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
       propertyPath: enemiesSpawner
       value: 
       objectReference: {fileID: 858795048}
@@ -1551,7 +1677,7 @@ GameObject:
   - component: {fileID: 226570333}
   - component: {fileID: 226570332}
   m_Layer: 5
-  m_Name: Text (TMP)
+  m_Name: Lives text
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1575,7 +1701,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
   m_AnchoredPosition: {x: 50, y: -50}
-  m_SizeDelta: {x: 250, y: 100}
+  m_SizeDelta: {x: 150, y: 100}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &226570332
 MonoBehaviour:
@@ -1624,15 +1750,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 100
-  m_fontSizeBase: 100
+  m_fontSize: 60
+  m_fontSizeBase: 60
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
   m_HorizontalAlignment: 1
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 1024
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -1733,6 +1859,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 358494122}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
@@ -1896,6 +2026,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 196980836}
+    - target: {fileID: 4479447495788299049, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
       propertyPath: m_Name
       value: EnemyMissile (24)
@@ -1932,6 +2066,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 55320499}
     m_Modifications:
+    - target: {fileID: 1247109518942718501, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
+      propertyPath: explosion
+      value: 
+      objectReference: {fileID: 7789647500557626074, guid: baa0daefc9eddb54d8b32785f4077e06, type: 3}
     - target: {fileID: 1247109518942718501, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
       propertyPath: enemiesSpawner
       value: 
@@ -2212,6 +2350,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 358494122}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
       objectReference: {fileID: 1766395097}
@@ -2299,6 +2441,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 196980836}
+    - target: {fileID: 4479447495788299049, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
       propertyPath: m_Name
       value: EnemyMissile (34)
@@ -2379,6 +2525,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 358494122}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
       objectReference: {fileID: 453635841}
@@ -2417,7 +2567,7 @@ GameObject:
   - component: {fileID: 318073173}
   - component: {fileID: 318073172}
   m_Layer: 5
-  m_Name: ComboMultiplier
+  m_Name: ComboMultiplier text
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2462,7 +2612,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: x99999
+  m_text: x0
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8791fd1413caedb40886b792ae5f919a, type: 2}
   m_sharedMaterial: {fileID: 5694295337555135376, guid: 8791fd1413caedb40886b792ae5f919a, type: 2}
@@ -2496,7 +2646,7 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 2
+  m_HorizontalAlignment: 1
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -2603,6 +2753,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 196980836}
+    - target: {fileID: 4479447495788299049, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
       propertyPath: m_Name
       value: EnemyMissile (5)
@@ -2683,6 +2837,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 358494122}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
       objectReference: {fileID: 412570722}
@@ -2708,6 +2866,92 @@ GameObject:
 Transform:
   m_CorrespondingSourceObject: {fileID: 3196397892873622844, guid: da2af9341567e6b4f83b223246376a44, type: 3}
   m_PrefabInstance: {fileID: 333527416}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &338853149
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 873455062}
+    m_Modifications:
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 8.54
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 4.19
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4425493039905344793, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: explosion
+      value: 
+      objectReference: {fileID: 7789647500557626074, guid: baa0daefc9eddb54d8b32785f4077e06, type: 3}
+    - target: {fileID: 4425493039905344793, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: missilesSet
+      value: 
+      objectReference: {fileID: 281516726}
+    - target: {fileID: 4425493039905344793, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: enemiesSpawner
+      value: 
+      objectReference: {fileID: 858795048}
+    - target: {fileID: 4425493039905344793, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: playerPosition
+      value: 
+      objectReference: {fileID: 467046891}
+    - target: {fileID: 4425493039905344793, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: enemiesSpawnerPool
+      value: 
+      objectReference: {fileID: 873455062}
+    - target: {fileID: 8774683106585480690, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_Name
+      value: MissilesEnemy (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8774683106585480690, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+--- !u!4 &338853150 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+  m_PrefabInstance: {fileID: 338853149}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &339245286 stripped
 GameObject:
@@ -2775,6 +3019,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 196980836}
+    - target: {fileID: 4479447495788299049, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
       propertyPath: m_Name
       value: EnemyMissile (38)
@@ -2859,6 +3107,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 358494122}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
@@ -2985,6 +3237,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 55320499}
     m_Modifications:
+    - target: {fileID: 1247109518942718501, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
+      propertyPath: explosion
+      value: 
+      objectReference: {fileID: 7789647500557626074, guid: baa0daefc9eddb54d8b32785f4077e06, type: 3}
     - target: {fileID: 1247109518942718501, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
       propertyPath: enemiesSpawner
       value: 
@@ -3126,6 +3382,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 358494122}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
@@ -3321,6 +3581,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 358494122}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
       objectReference: {fileID: 1197315597}
@@ -3419,6 +3683,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 358494122}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
       objectReference: {fileID: 1291381189}
@@ -3501,6 +3769,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 196980836}
+    - target: {fileID: 4479447495788299049, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
       propertyPath: m_Name
       value: EnemyMissile (32)
@@ -3580,6 +3852,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 358494122}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
@@ -3663,6 +3939,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 358494122}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
@@ -3858,6 +4138,92 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &544491121
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 873455062}
+    m_Modifications:
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 4.48
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -7.84
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4425493039905344793, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: explosion
+      value: 
+      objectReference: {fileID: 7789647500557626074, guid: baa0daefc9eddb54d8b32785f4077e06, type: 3}
+    - target: {fileID: 4425493039905344793, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: missilesSet
+      value: 
+      objectReference: {fileID: 281516726}
+    - target: {fileID: 4425493039905344793, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: enemiesSpawner
+      value: 
+      objectReference: {fileID: 858795048}
+    - target: {fileID: 4425493039905344793, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: playerPosition
+      value: 
+      objectReference: {fileID: 467046891}
+    - target: {fileID: 4425493039905344793, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: enemiesSpawnerPool
+      value: 
+      objectReference: {fileID: 873455062}
+    - target: {fileID: 8774683106585480690, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_Name
+      value: MissilesEnemy (7)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8774683106585480690, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+--- !u!4 &544491122 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+  m_PrefabInstance: {fileID: 544491121}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &551701293 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
@@ -3924,6 +4290,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 196980836}
+    - target: {fileID: 4479447495788299049, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
       propertyPath: m_Name
       value: EnemyMissile (39)
@@ -4313,6 +4683,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 358494122}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
       objectReference: {fileID: 1708461452}
@@ -4395,6 +4769,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 358494122}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
@@ -4569,6 +4947,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 358494122}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
       objectReference: {fileID: 2125207281}
@@ -4651,6 +5033,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 358494122}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
@@ -4735,6 +5121,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 358494122}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
       objectReference: {fileID: 237322753}
@@ -4817,6 +5207,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 196980836}
+    - target: {fileID: 4479447495788299049, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
       propertyPath: m_Name
       value: EnemyMissile
@@ -4897,6 +5291,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 358494122}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
       objectReference: {fileID: 306580887}
@@ -4931,6 +5329,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 55320499}
     m_Modifications:
+    - target: {fileID: 1247109518942718501, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
+      propertyPath: explosion
+      value: 
+      objectReference: {fileID: 7789647500557626074, guid: baa0daefc9eddb54d8b32785f4077e06, type: 3}
     - target: {fileID: 1247109518942718501, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
       propertyPath: enemiesSpawner
       value: 
@@ -5005,6 +5407,92 @@ Transform:
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6623628609952034286, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
   m_PrefabInstance: {fileID: 723728588}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &724736281
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 873455062}
+    m_Modifications:
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -7.65
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 5.23
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4425493039905344793, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: explosion
+      value: 
+      objectReference: {fileID: 7789647500557626074, guid: baa0daefc9eddb54d8b32785f4077e06, type: 3}
+    - target: {fileID: 4425493039905344793, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: missilesSet
+      value: 
+      objectReference: {fileID: 281516726}
+    - target: {fileID: 4425493039905344793, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: enemiesSpawner
+      value: 
+      objectReference: {fileID: 858795048}
+    - target: {fileID: 4425493039905344793, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: playerPosition
+      value: 
+      objectReference: {fileID: 467046891}
+    - target: {fileID: 4425493039905344793, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: enemiesSpawnerPool
+      value: 
+      objectReference: {fileID: 873455062}
+    - target: {fileID: 8774683106585480690, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_Name
+      value: MissilesEnemy (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8774683106585480690, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+--- !u!4 &724736282 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+  m_PrefabInstance: {fileID: 724736281}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &737751232
 PrefabInstance:
@@ -5137,6 +5625,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 196980836}
+    - target: {fileID: 4479447495788299049, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
       propertyPath: m_Name
       value: EnemyMissile (20)
@@ -5216,6 +5708,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 358494122}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
@@ -5300,6 +5796,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 358494122}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
       objectReference: {fileID: 464354576}
@@ -5382,6 +5882,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 358494122}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
@@ -5466,6 +5970,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 358494122}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
       objectReference: {fileID: 657209162}
@@ -5548,6 +6056,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 196980836}
+    - target: {fileID: 4479447495788299049, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
       propertyPath: m_Name
       value: EnemyMissile (26)
@@ -5628,6 +6140,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 358494122}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
       objectReference: {fileID: 654042424}
@@ -5705,7 +6221,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 858795046}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 4ee46499a14eb67469e6b6cfd08c6a79, type: 3}
   m_Name: 
@@ -5851,6 +6367,13 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 551701293}
+  - {fileID: 1432797752}
+  - {fileID: 1261478348}
+  - {fileID: 724736282}
+  - {fileID: 338853150}
+  - {fileID: 33135520}
+  - {fileID: 914643157}
+  - {fileID: 544491122}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &875291602
@@ -5861,6 +6384,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 55320499}
     m_Modifications:
+    - target: {fileID: 1247109518942718501, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
+      propertyPath: explosion
+      value: 
+      objectReference: {fileID: 7789647500557626074, guid: baa0daefc9eddb54d8b32785f4077e06, type: 3}
     - target: {fileID: 1247109518942718501, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
       propertyPath: enemiesSpawner
       value: 
@@ -5993,6 +6520,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 358494122}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
       objectReference: {fileID: 1750840728}
@@ -6047,7 +6578,8 @@ Transform:
   m_LocalPosition: {x: -1.2315, y: 0.24156, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 1283249205}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &897759256
@@ -6106,6 +6638,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 196980836}
+    - target: {fileID: 4479447495788299049, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
       propertyPath: m_Name
       value: EnemyMissile (31)
@@ -6185,6 +6721,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 358494122}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
@@ -6269,6 +6809,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 358494122}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
       objectReference: {fileID: 211504780}
@@ -6299,6 +6843,92 @@ Transform:
 ParticleSystem:
   m_CorrespondingSourceObject: {fileID: 8080261753519536154, guid: da2af9341567e6b4f83b223246376a44, type: 3}
   m_PrefabInstance: {fileID: 1145367788}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &914643156
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 873455062}
+    m_Modifications:
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 10.55
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -3.52
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4425493039905344793, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: explosion
+      value: 
+      objectReference: {fileID: 7789647500557626074, guid: baa0daefc9eddb54d8b32785f4077e06, type: 3}
+    - target: {fileID: 4425493039905344793, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: missilesSet
+      value: 
+      objectReference: {fileID: 281516726}
+    - target: {fileID: 4425493039905344793, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: enemiesSpawner
+      value: 
+      objectReference: {fileID: 858795048}
+    - target: {fileID: 4425493039905344793, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: playerPosition
+      value: 
+      objectReference: {fileID: 467046891}
+    - target: {fileID: 4425493039905344793, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: enemiesSpawnerPool
+      value: 
+      objectReference: {fileID: 873455062}
+    - target: {fileID: 8774683106585480690, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_Name
+      value: MissilesEnemy (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8774683106585480690, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+--- !u!4 &914643157 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+  m_PrefabInstance: {fileID: 914643156}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &914704117
 GameObject:
@@ -6512,6 +7142,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 196980836}
+    - target: {fileID: 4479447495788299049, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
       propertyPath: m_Name
       value: EnemyMissile (36)
@@ -6652,6 +7286,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 55320499}
     m_Modifications:
     - target: {fileID: 1247109518942718501, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
+      propertyPath: explosion
+      value: 
+      objectReference: {fileID: 7789647500557626074, guid: baa0daefc9eddb54d8b32785f4077e06, type: 3}
+    - target: {fileID: 1247109518942718501, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
       propertyPath: enemiesSpawner
       value: 
       objectReference: {fileID: 858795048}
@@ -6729,6 +7367,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 55320499}
     m_Modifications:
+    - target: {fileID: 1247109518942718501, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
+      propertyPath: explosion
+      value: 
+      objectReference: {fileID: 7789647500557626074, guid: baa0daefc9eddb54d8b32785f4077e06, type: 3}
     - target: {fileID: 1247109518942718501, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
       propertyPath: enemiesSpawner
       value: 
@@ -6812,6 +7454,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 55320499}
     m_Modifications:
+    - target: {fileID: 1247109518942718501, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
+      propertyPath: explosion
+      value: 
+      objectReference: {fileID: 7789647500557626074, guid: baa0daefc9eddb54d8b32785f4077e06, type: 3}
     - target: {fileID: 1247109518942718501, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
       propertyPath: enemiesSpawner
       value: 
@@ -6939,6 +7585,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 358494122}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
       objectReference: {fileID: 2104984028}
@@ -6978,6 +7628,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 55320499}
     m_Modifications:
+    - target: {fileID: 1247109518942718501, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
+      propertyPath: explosion
+      value: 
+      objectReference: {fileID: 7789647500557626074, guid: baa0daefc9eddb54d8b32785f4077e06, type: 3}
     - target: {fileID: 1247109518942718501, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
       propertyPath: enemiesSpawner
       value: 
@@ -7180,6 +7834,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 358494122}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
       objectReference: {fileID: 1557245152}
@@ -7262,6 +7920,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 358494122}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
@@ -7346,6 +8008,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 358494122}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
       objectReference: {fileID: 1995529656}
@@ -7428,6 +8094,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 358494122}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
@@ -7512,6 +8182,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 358494122}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
       objectReference: {fileID: 1496283104}
@@ -7594,6 +8268,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 358494122}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
@@ -7749,6 +8427,7 @@ RectTransform:
   m_Children:
   - {fileID: 1495743399}
   - {fileID: 226570331}
+  - {fileID: 1486280577}
   - {fileID: 318073171}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -7813,6 +8492,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 196980836}
+    - target: {fileID: 4479447495788299049, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
       propertyPath: m_Name
       value: EnemyMissile (8)
@@ -7844,6 +8527,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 55320499}
     m_Modifications:
+    - target: {fileID: 1247109518942718501, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
+      propertyPath: explosion
+      value: 
+      objectReference: {fileID: 7789647500557626074, guid: baa0daefc9eddb54d8b32785f4077e06, type: 3}
     - target: {fileID: 1247109518942718501, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
       propertyPath: enemiesSpawner
       value: 
@@ -7976,6 +8663,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 358494122}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
       objectReference: {fileID: 1831601766}
@@ -8015,6 +8706,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 55320499}
     m_Modifications:
+    - target: {fileID: 1247109518942718501, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
+      propertyPath: explosion
+      value: 
+      objectReference: {fileID: 7789647500557626074, guid: baa0daefc9eddb54d8b32785f4077e06, type: 3}
     - target: {fileID: 1247109518942718501, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
       propertyPath: enemiesSpawner
       value: 
@@ -8156,6 +8851,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 358494122}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
@@ -8304,6 +9003,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 196980836}
+    - target: {fileID: 4479447495788299049, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
       propertyPath: m_Name
       value: EnemyMissile (3)
@@ -8332,200 +9035,102 @@ ParticleSystem:
   m_CorrespondingSourceObject: {fileID: 8080261753519536154, guid: da2af9341567e6b4f83b223246376a44, type: 3}
   m_PrefabInstance: {fileID: 692074990}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1261478347
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 873455062}
+    m_Modifications:
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -12.95
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -1.46
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4425493039905344793, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: explosion
+      value: 
+      objectReference: {fileID: 7789647500557626074, guid: baa0daefc9eddb54d8b32785f4077e06, type: 3}
+    - target: {fileID: 4425493039905344793, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: missilesSet
+      value: 
+      objectReference: {fileID: 281516726}
+    - target: {fileID: 4425493039905344793, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: enemiesSpawner
+      value: 
+      objectReference: {fileID: 858795048}
+    - target: {fileID: 4425493039905344793, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: playerPosition
+      value: 
+      objectReference: {fileID: 467046891}
+    - target: {fileID: 4425493039905344793, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: enemiesSpawnerPool
+      value: 
+      objectReference: {fileID: 873455062}
+    - target: {fileID: 8774683106585480690, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_Name
+      value: MissilesEnemy (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8774683106585480690, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+--- !u!4 &1261478348 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+  m_PrefabInstance: {fileID: 1261478347}
+  m_PrefabAsset: {fileID: 0}
 --- !u!198 &1266616855 stripped
 ParticleSystem:
   m_CorrespondingSourceObject: {fileID: 8080261753519536154, guid: da2af9341567e6b4f83b223246376a44, type: 3}
   m_PrefabInstance: {fileID: 2097673516}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &1283249203
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1283249205}
-  - component: {fileID: 1283249204}
-  - component: {fileID: 1283249207}
-  - component: {fileID: 1283249206}
-  - component: {fileID: 1283249208}
-  m_Layer: 0
-  m_Name: VortexEnemy
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!212 &1283249204
-SpriteRenderer:
-  serializedVersion: 3
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1283249203}
-  m_Enabled: 1
-  m_CastShadows: 0
-  m_ReceiveShadows: 0
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 0
-  m_RayTraceProcedural: 0
-  m_RayTracingAccelStructBuildFlagsOverride: 0
-  m_RayTracingAccelStructBuildFlags: 1
-  m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 0
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 7
-  m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 06828339c5c0be646b63e9f73657d5d5, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_FlipX: 0
-  m_FlipY: 0
-  m_DrawMode: 0
-  m_Size: {x: 1, y: 1}
-  m_AdaptiveModeThreshold: 0.5
-  m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
-  m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
---- !u!4 &1283249205
+--- !u!4 &1283249205 stripped
 Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
+  m_CorrespondingSourceObject: {fileID: 1573413437528297432, guid: aaf4fa1496b5a1943bdc8a07c6d70b58, type: 3}
+  m_PrefabInstance: {fileID: 4169166192371304804}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1283249203}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 5, y: -6.13, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!50 &1283249206
-Rigidbody2D:
-  serializedVersion: 5
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1283249203}
-  m_BodyType: 0
-  m_Simulated: 1
-  m_UseFullKinematicContacts: 0
-  m_UseAutoMass: 0
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_GravityScale: 0
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_Interpolate: 0
-  m_SleepingMode: 1
-  m_CollisionDetection: 0
-  m_Constraints: 0
---- !u!61 &1283249207
-BoxCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1283249203}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 1
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_SpriteTilingProperty:
-    border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1.28, y: 1.28}
-    newSize: {x: 1, y: 1}
-    adaptiveTilingThreshold: 0.5
-    drawMode: 0
-    adaptiveTiling: 0
-  m_AutoTiling: 0
-  m_Size: {x: 0.85, y: 1}
-  m_EdgeRadius: 0
---- !u!114 &1283249208
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1283249203}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9a23f48ca5446e84789648cdc87aab22, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::VortexEnemyBehaviour
-  vortexFireRate: 2
-  blueVortexPool: {fileID: 1211356973}
-  redVortexPool: {fileID: 1638485799}
-  playerPosition: {fileID: 467046891}
-  advanceDistance: 5
-  duration: 2
-  enemiesSpawnerPool: {fileID: 896979613}
-  enemiesSpawner: {fileID: 858795048}
-  spawnArea: {fileID: 1908304764}
 --- !u!1001 &1283683404
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -8583,6 +9188,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 358494122}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
       objectReference: {fileID: 1660112839}
@@ -8609,6 +9218,53 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3196397892873622844, guid: da2af9341567e6b4f83b223246376a44, type: 3}
   m_PrefabInstance: {fileID: 1283683404}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1288502918
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1288502919}
+  - component: {fileID: 1288502920}
+  m_Layer: 0
+  m_Name: Score Manager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1288502919
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1288502918}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1288502920
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1288502918}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e77afa3c10dca4047b7caff16cdfa452, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ScoreManager
+  SecondsToFinishCombo: 4
+  scoreText: {fileID: 1756578410}
+  comboText: {fileID: 318073172}
 --- !u!1 &1289241074
 GameObject:
   m_ObjectHideFlags: 0
@@ -8696,6 +9352,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 358494122}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
@@ -8864,6 +9524,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 196980836}
+    - target: {fileID: 4479447495788299049, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
       propertyPath: m_Name
       value: EnemyMissile (23)
@@ -8900,6 +9564,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 55320499}
     m_Modifications:
+    - target: {fileID: 1247109518942718501, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
+      propertyPath: explosion
+      value: 
+      objectReference: {fileID: 7789647500557626074, guid: baa0daefc9eddb54d8b32785f4077e06, type: 3}
     - target: {fileID: 1247109518942718501, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
       propertyPath: enemiesSpawner
       value: 
@@ -9097,6 +9765,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 358494122}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
       objectReference: {fileID: 1869597691}
@@ -9179,6 +9851,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 196980836}
+    - target: {fileID: 4479447495788299049, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
       propertyPath: m_Name
       value: EnemyMissile (16)
@@ -9259,6 +9935,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 358494122}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
       objectReference: {fileID: 947687542}
@@ -9293,6 +9973,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 55320499}
     m_Modifications:
+    - target: {fileID: 1247109518942718501, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
+      propertyPath: explosion
+      value: 
+      objectReference: {fileID: 7789647500557626074, guid: baa0daefc9eddb54d8b32785f4077e06, type: 3}
     - target: {fileID: 1247109518942718501, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
       propertyPath: enemiesSpawner
       value: 
@@ -9505,6 +10189,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 358494122}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
       objectReference: {fileID: 1515553317}
@@ -9592,6 +10280,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 358494122}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
@@ -9781,6 +10473,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 196980836}
+    - target: {fileID: 4479447495788299049, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
       propertyPath: m_Name
       value: EnemyMissile (15)
@@ -9803,6 +10499,92 @@ Transform:
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
   m_PrefabInstance: {fileID: 1416915871}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1432797751
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 873455062}
+    m_Modifications:
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1.18
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 5.08
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4425493039905344793, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: explosion
+      value: 
+      objectReference: {fileID: 7789647500557626074, guid: baa0daefc9eddb54d8b32785f4077e06, type: 3}
+    - target: {fileID: 4425493039905344793, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: missilesSet
+      value: 
+      objectReference: {fileID: 281516726}
+    - target: {fileID: 4425493039905344793, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: enemiesSpawner
+      value: 
+      objectReference: {fileID: 858795048}
+    - target: {fileID: 4425493039905344793, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: playerPosition
+      value: 
+      objectReference: {fileID: 467046891}
+    - target: {fileID: 4425493039905344793, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: enemiesSpawnerPool
+      value: 
+      objectReference: {fileID: 873455062}
+    - target: {fileID: 8774683106585480690, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_Name
+      value: MissilesEnemy (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8774683106585480690, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+--- !u!4 &1432797752 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2982215563935903204, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+  m_PrefabInstance: {fileID: 1432797751}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &1432827975
 GameObject:
@@ -10048,6 +10830,144 @@ ParticleSystem:
   m_CorrespondingSourceObject: {fileID: 8080261753519536154, guid: da2af9341567e6b4f83b223246376a44, type: 3}
   m_PrefabInstance: {fileID: 1497409213}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1486280576
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1486280577}
+  - component: {fileID: 1486280579}
+  - component: {fileID: 1486280578}
+  m_Layer: 5
+  m_Name: Score text
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1486280577
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1486280576}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1756578409}
+  m_Father: {fileID: 1151359159}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 1, y: 1}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: -300, y: -50}
+  m_SizeDelta: {x: 150, y: 100}
+  m_Pivot: {x: 1, y: 1}
+--- !u!114 &1486280578
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1486280576}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: 'Score:'
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 8791fd1413caedb40886b792ae5f919a, type: 2}
+  m_sharedMaterial: {fileID: 5694295337555135376, guid: 8791fd1413caedb40886b792ae5f919a, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4280004176
+  m_fontColor: {r: 0.31188798, g: 0.6830188, b: 0.10696327, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 60
+  m_fontSizeBase: 60
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 1024
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656bu
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &1486280579
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1486280576}
+  m_CullTransparentMesh: 1
 --- !u!198 &1491929421 stripped
 ParticleSystem:
   m_CorrespondingSourceObject: {fileID: 8080261753519536154, guid: da2af9341567e6b4f83b223246376a44, type: 3}
@@ -10204,6 +11124,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 358494122}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
       objectReference: {fileID: 1479618557}
@@ -10287,6 +11211,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 358494122}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
       objectReference: {fileID: 1394215004}
@@ -10369,6 +11297,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 358494122}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
@@ -10457,6 +11389,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 196980836}
+    - target: {fileID: 4479447495788299049, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
       propertyPath: m_Name
       value: EnemyMissile (35)
@@ -10551,6 +11487,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 196980836}
+    - target: {fileID: 4479447495788299049, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
       propertyPath: m_Name
       value: EnemyMissile (27)
@@ -10582,6 +11522,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 55320499}
     m_Modifications:
+    - target: {fileID: 1247109518942718501, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
+      propertyPath: explosion
+      value: 
+      objectReference: {fileID: 7789647500557626074, guid: baa0daefc9eddb54d8b32785f4077e06, type: 3}
     - target: {fileID: 1247109518942718501, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
       propertyPath: enemiesSpawner
       value: 
@@ -10665,6 +11609,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 55320499}
     m_Modifications:
+    - target: {fileID: 1247109518942718501, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
+      propertyPath: explosion
+      value: 
+      objectReference: {fileID: 7789647500557626074, guid: baa0daefc9eddb54d8b32785f4077e06, type: 3}
     - target: {fileID: 1247109518942718501, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
       propertyPath: enemiesSpawner
       value: 
@@ -10797,6 +11745,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 358494122}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
       objectReference: {fileID: 1398346282}
@@ -10879,6 +11831,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 358494122}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
@@ -11332,6 +12288,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 358494122}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
       objectReference: {fileID: 41407408}
@@ -11366,6 +12326,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 55320499}
     m_Modifications:
+    - target: {fileID: 1247109518942718501, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
+      propertyPath: explosion
+      value: 
+      objectReference: {fileID: 7789647500557626074, guid: baa0daefc9eddb54d8b32785f4077e06, type: 3}
     - target: {fileID: 1247109518942718501, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
       propertyPath: enemiesSpawner
       value: 
@@ -11498,6 +12462,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 358494122}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
       objectReference: {fileID: 211251502}
@@ -11580,6 +12548,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 196980836}
+    - target: {fileID: 4479447495788299049, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
       propertyPath: m_Name
       value: EnemyMissile (2)
@@ -11695,6 +12667,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 196980836}
+    - target: {fileID: 4479447495788299049, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
       propertyPath: m_Name
       value: EnemyMissile (6)
@@ -11780,6 +12756,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 358494122}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
       objectReference: {fileID: 961911348}
@@ -11862,6 +12842,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 358494122}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
@@ -11951,6 +12935,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 358494122}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
       objectReference: {fileID: 1878105256}
@@ -11985,6 +12973,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 55320499}
     m_Modifications:
+    - target: {fileID: 1247109518942718501, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
+      propertyPath: explosion
+      value: 
+      objectReference: {fileID: 7789647500557626074, guid: baa0daefc9eddb54d8b32785f4077e06, type: 3}
     - target: {fileID: 1247109518942718501, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
       propertyPath: enemiesSpawner
       value: 
@@ -12065,6 +13057,143 @@ ParticleSystem:
   m_CorrespondingSourceObject: {fileID: 8080261753519536154, guid: da2af9341567e6b4f83b223246376a44, type: 3}
   m_PrefabInstance: {fileID: 891694506}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1756578408
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1756578409}
+  - component: {fileID: 1756578411}
+  - component: {fileID: 1756578410}
+  m_Layer: 5
+  m_Name: Score number
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1756578409
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1756578408}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1486280577}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 1, y: 0.5}
+  m_AnchorMax: {x: 1, y: 0.5}
+  m_AnchoredPosition: {x: 300, y: 0}
+  m_SizeDelta: {x: 300, y: 100}
+  m_Pivot: {x: 1, y: 0.5}
+--- !u!114 &1756578410
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1756578408}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: 0
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 8791fd1413caedb40886b792ae5f919a, type: 2}
+  m_sharedMaterial: {fileID: 5694295337555135376, guid: 8791fd1413caedb40886b792ae5f919a, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4280004176
+  m_fontColor: {r: 0.3137255, g: 0.68235296, b: 0.105882354, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 100
+  m_fontSizeBase: 100
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 1024
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656bu
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &1756578411
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1756578408}
+  m_CullTransparentMesh: 1
 --- !u!198 &1766395097 stripped
 ParticleSystem:
   m_CorrespondingSourceObject: {fileID: 8080261753519536154, guid: da2af9341567e6b4f83b223246376a44, type: 3}
@@ -12126,6 +13255,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 196980836}
+    - target: {fileID: 4479447495788299049, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
       propertyPath: m_Name
       value: EnemyMissile (29)
@@ -12205,6 +13338,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 196980836}
+    - target: {fileID: 4479447495788299049, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
       propertyPath: m_Name
       value: EnemyMissile (14)
@@ -12284,6 +13421,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 358494122}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
@@ -12447,6 +13588,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 196980836}
+    - target: {fileID: 4479447495788299049, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
       propertyPath: m_Name
       value: EnemyMissile (19)
@@ -12526,6 +13671,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 196980836}
+    - target: {fileID: 4479447495788299049, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
       propertyPath: m_Name
       value: EnemyMissile (22)
@@ -12610,6 +13759,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 358494122}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
@@ -12698,6 +13851,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 358494122}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
@@ -12812,6 +13969,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 196980836}
+    - target: {fileID: 4479447495788299049, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
       propertyPath: m_Name
       value: EnemyMissile (21)
@@ -12864,7 +14025,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c606885950260884aa5bf6437fc5b37c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpawnArea
-  areaSize: {x: 10, y: 10}
+  areaSize: {x: 16, y: 8}
 --- !u!4 &1908304765
 Transform:
   m_ObjectHideFlags: 0
@@ -13011,6 +14172,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 196980836}
+    - target: {fileID: 4479447495788299049, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
       propertyPath: m_Name
       value: EnemyMissile (11)
@@ -13165,6 +14330,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 196980836}
+    - target: {fileID: 4479447495788299049, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
       propertyPath: m_Name
       value: EnemyMissile (18)
@@ -13244,6 +14413,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 196980836}
+    - target: {fileID: 4479447495788299049, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
       propertyPath: m_Name
       value: EnemyMissile (33)
@@ -13323,6 +14496,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 196980836}
+    - target: {fileID: 4479447495788299049, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
       propertyPath: m_Name
       value: EnemyMissile (10)
@@ -13373,7 +14550,7 @@ GameObject:
   - component: {fileID: 2025192527}
   - component: {fileID: 2025192526}
   m_Layer: 5
-  m_Name: LivesNumber
+  m_Name: Lives number
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -13393,11 +14570,11 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 226570331}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 180, y: 0}
-  m_SizeDelta: {x: 100, y: 100}
-  m_Pivot: {x: 0.5, y: 0.5}
+  m_AnchorMin: {x: 1, y: 0.5}
+  m_AnchorMax: {x: 1, y: 0.5}
+  m_AnchoredPosition: {x: 305.51, y: 0}
+  m_SizeDelta: {x: 300, y: 100}
+  m_Pivot: {x: 1, y: 0.5}
 --- !u!114 &2025192526
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13418,7 +14595,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 3
+  m_text: 9999
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8791fd1413caedb40886b792ae5f919a, type: 2}
   m_sharedMaterial: {fileID: 5694295337555135376, guid: 8791fd1413caedb40886b792ae5f919a, type: 2}
@@ -13453,7 +14630,7 @@ MonoBehaviour:
   m_fontSizeMax: 72
   m_fontStyle: 0
   m_HorizontalAlignment: 1
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 1024
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -13554,6 +14731,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 358494122}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
@@ -13722,6 +14903,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 196980836}
+    - target: {fileID: 4479447495788299049, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
       propertyPath: m_Name
       value: EnemyMissile (30)
@@ -13801,6 +14986,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 358494122}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
@@ -13911,6 +15100,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 55320499}
     m_Modifications:
+    - target: {fileID: 1247109518942718501, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
+      propertyPath: explosion
+      value: 
+      objectReference: {fileID: 7789647500557626074, guid: baa0daefc9eddb54d8b32785f4077e06, type: 3}
     - target: {fileID: 1247109518942718501, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
       propertyPath: enemiesSpawner
       value: 
@@ -14042,6 +15235,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 196980836}
+    - target: {fileID: 4479447495788299049, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
       propertyPath: m_Name
       value: EnemyMissile (37)
@@ -14121,6 +15318,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 196980836}
+    - target: {fileID: 4479447495788299049, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
       propertyPath: m_Name
       value: EnemyMissile (4)
@@ -14231,6 +15432,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 196980836}
+    - target: {fileID: 4479447495788299049, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
       propertyPath: m_Name
       value: EnemyMissile (28)
@@ -14310,6 +15515,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 196980836}
+    - target: {fileID: 4479447495788299049, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
       propertyPath: m_Name
       value: EnemyMissile (17)
@@ -14389,6 +15598,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 358494122}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
@@ -14579,6 +15792,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 358494122}
     - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
+    - target: {fileID: 4479447495788299049, guid: da2af9341567e6b4f83b223246376a44, type: 3}
       propertyPath: particleExplosion
       value: 
       objectReference: {fileID: 1491929421}
@@ -14618,6 +15835,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 55320499}
     m_Modifications:
+    - target: {fileID: 1247109518942718501, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
+      propertyPath: explosion
+      value: 
+      objectReference: {fileID: 7789647500557626074, guid: baa0daefc9eddb54d8b32785f4077e06, type: 3}
     - target: {fileID: 1247109518942718501, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
       propertyPath: enemiesSpawner
       value: 
@@ -14754,6 +15975,10 @@ PrefabInstance:
       propertyPath: missilesPool
       value: 
       objectReference: {fileID: 196980836}
+    - target: {fileID: 4479447495788299049, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
+      propertyPath: scoreManager
+      value: 
+      objectReference: {fileID: 1288502920}
     - target: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
       propertyPath: m_Name
       value: EnemyMissile (25)
@@ -14777,6 +16002,95 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 4645176391226762409, guid: 62fcd20bfaafe0f49a20a391427d9ca6, type: 3}
   m_PrefabInstance: {fileID: 2146176590}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &4169166192371304804
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 896979613}
+    m_Modifications:
+    - target: {fileID: 1573413437528297432, guid: aaf4fa1496b5a1943bdc8a07c6d70b58, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 6.2315
+      objectReference: {fileID: 0}
+    - target: {fileID: 1573413437528297432, guid: aaf4fa1496b5a1943bdc8a07c6d70b58, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -6.37156
+      objectReference: {fileID: 0}
+    - target: {fileID: 1573413437528297432, guid: aaf4fa1496b5a1943bdc8a07c6d70b58, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1573413437528297432, guid: aaf4fa1496b5a1943bdc8a07c6d70b58, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1573413437528297432, guid: aaf4fa1496b5a1943bdc8a07c6d70b58, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1573413437528297432, guid: aaf4fa1496b5a1943bdc8a07c6d70b58, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1573413437528297432, guid: aaf4fa1496b5a1943bdc8a07c6d70b58, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1573413437528297432, guid: aaf4fa1496b5a1943bdc8a07c6d70b58, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1573413437528297432, guid: aaf4fa1496b5a1943bdc8a07c6d70b58, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1573413437528297432, guid: aaf4fa1496b5a1943bdc8a07c6d70b58, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5248500999571482802, guid: aaf4fa1496b5a1943bdc8a07c6d70b58, type: 3}
+      propertyPath: m_Name
+      value: VortexEnemy
+      objectReference: {fileID: 0}
+    - target: {fileID: 5248500999571482802, guid: aaf4fa1496b5a1943bdc8a07c6d70b58, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5817792292060145113, guid: aaf4fa1496b5a1943bdc8a07c6d70b58, type: 3}
+      propertyPath: explosion
+      value: 
+      objectReference: {fileID: 7789647500557626074, guid: baa0daefc9eddb54d8b32785f4077e06, type: 3}
+    - target: {fileID: 5817792292060145113, guid: aaf4fa1496b5a1943bdc8a07c6d70b58, type: 3}
+      propertyPath: spawnArea
+      value: 
+      objectReference: {fileID: 1908304764}
+    - target: {fileID: 5817792292060145113, guid: aaf4fa1496b5a1943bdc8a07c6d70b58, type: 3}
+      propertyPath: redVortexPool
+      value: 
+      objectReference: {fileID: 1638485799}
+    - target: {fileID: 5817792292060145113, guid: aaf4fa1496b5a1943bdc8a07c6d70b58, type: 3}
+      propertyPath: blueVortexPool
+      value: 
+      objectReference: {fileID: 1211356973}
+    - target: {fileID: 5817792292060145113, guid: aaf4fa1496b5a1943bdc8a07c6d70b58, type: 3}
+      propertyPath: enemiesSpawner
+      value: 
+      objectReference: {fileID: 858795048}
+    - target: {fileID: 5817792292060145113, guid: aaf4fa1496b5a1943bdc8a07c6d70b58, type: 3}
+      propertyPath: playerPosition
+      value: 
+      objectReference: {fileID: 467046891}
+    - target: {fileID: 5817792292060145113, guid: aaf4fa1496b5a1943bdc8a07c6d70b58, type: 3}
+      propertyPath: enemiesSpawnerPool
+      value: 
+      objectReference: {fileID: 896979613}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: aaf4fa1496b5a1943bdc8a07c6d70b58, type: 3}
 --- !u!1001 &4413694420843561089
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -14826,6 +16140,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4425493039905344793, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: explosion
+      value: 
+      objectReference: {fileID: 7789647500557626074, guid: baa0daefc9eddb54d8b32785f4077e06, type: 3}
+    - target: {fileID: 4425493039905344793, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
       propertyPath: missilesSet
       value: 
       objectReference: {fileID: 281516726}
@@ -14845,6 +16163,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: MissilesEnemy
       objectReference: {fileID: 0}
+    - target: {fileID: 8774683106585480690, guid: e754a705fe8a59741b119b1e57a81147, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -14858,6 +16180,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 55320499}
     m_Modifications:
+    - target: {fileID: 1247109518942718501, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
+      propertyPath: explosion
+      value: 
+      objectReference: {fileID: 7789647500557626074, guid: baa0daefc9eddb54d8b32785f4077e06, type: 3}
     - target: {fileID: 1247109518942718501, guid: 1adb41cc8bb3df04a84e067dc9d41354, type: 3}
       propertyPath: enemiesSpawner
       value: 
@@ -14940,6 +16266,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 519420031}
     - target: {fileID: 2004275949040611477, guid: 6247617698e0f284f8dbb8451236872a, type: 3}
+      propertyPath: livesText
+      value: 
+      objectReference: {fileID: 2025192526}
+    - target: {fileID: 2004275949040611477, guid: 6247617698e0f284f8dbb8451236872a, type: 3}
       propertyPath: missilesSet
       value: 
       objectReference: {fileID: 281516726}
@@ -14961,7 +16291,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2004275949040611477, guid: 6247617698e0f284f8dbb8451236872a, type: 3}
       propertyPath: missilesFireRate
-      value: 0.6
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2004275949040611477, guid: 6247617698e0f284f8dbb8451236872a, type: 3}
       propertyPath: vortexCooldownBar
@@ -14973,7 +16303,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2254698485381796541, guid: 6247617698e0f284f8dbb8451236872a, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 3.94
+      value: -1.6
       objectReference: {fileID: 0}
     - target: {fileID: 2254698485381796541, guid: 6247617698e0f284f8dbb8451236872a, type: 3}
       propertyPath: m_LocalPosition.z
@@ -15007,6 +16337,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7718259080799873689, guid: 6247617698e0f284f8dbb8451236872a, type: 3}
+      propertyPath: m_IsTrigger
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8188571219179108060, guid: 6247617698e0f284f8dbb8451236872a, type: 3}
       propertyPath: m_Name
       value: Player
@@ -15037,4 +16371,4 @@ SceneRoots:
   - {fileID: 953953463}
   - {fileID: 1616070185}
   - {fileID: 1908304765}
-  - {fileID: 1283249205}
+  - {fileID: 1288502919}

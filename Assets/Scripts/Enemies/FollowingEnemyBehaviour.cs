@@ -1,15 +1,22 @@
 using System;
+using System.Collections;
+using Enemies;
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.Serialization;
 
-public class FollowingEnemyBehaviour : MonoBehaviour
+public class FollowingEnemyBehaviour : MonoBehaviour, IEnemy
 {
     [SerializeField] private float speed;
     [SerializeField] private float maxSpeed;
+    [SerializeField] private int scoreValue;
     [SerializeField] private ParticleSystem explosionVFX;
     [SerializeField] private Transform enemiesSpawnerPool;
     [SerializeField] private EnemiesSpawner enemiesSpawner;
+    [SerializeField] private GameObject explosionRadius;
+    [SerializeField] private ParticleSystem explosion;
+    
+    public int Score { get => scoreValue; }
     
     private Rigidbody2D _rigidbody2D;
     private Transform _playerTransform;
@@ -35,29 +42,26 @@ public class FollowingEnemyBehaviour : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
-            _pulseAnimation.Rewind();
             _pulseAnimation.Play();
-        }
-    }
-
-    private void OnTriggerExit2D(Collider2D other)
-    {
-        if (other.CompareTag("Player"))
-        {
-            _spriteRenderer.color = Color.white;
-            _pulseAnimation.Stop();
         }
     }
     
     private void Explode()
     {
+        explosionRadius.SetActive(true);
         explosionVFX.Play();
     }
 
     public void ReturnToPool()
     {
+        InstantiateExplosion();
         gameObject.SetActive(false);
         transform.position = enemiesSpawnerPool.position;
         enemiesSpawner.FollowingEnemiesQueue.Enqueue(gameObject);
+    }
+
+    public void InstantiateExplosion()
+    {
+        Instantiate(explosion, transform.position, transform.rotation);
     }
 }

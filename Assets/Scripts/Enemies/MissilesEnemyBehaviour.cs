@@ -1,11 +1,13 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using Enemies;
 using UnityEngine;
 
-public class MissilesEnemyBehaviour : MonoBehaviour
+public class MissilesEnemyBehaviour : MonoBehaviour, IEnemy
 {
     [SerializeField] private float  missilesFireRate;
+    [SerializeField] private int scoreValue;
     [SerializeField] private MissilesSet missilesSet;
     [SerializeField] private Transform firePoint;
     [SerializeField] private Transform playerPosition;
@@ -13,7 +15,10 @@ public class MissilesEnemyBehaviour : MonoBehaviour
     [SerializeField] private float duration;
     [SerializeField] private Transform enemiesSpawnerPool;
     [SerializeField] private EnemiesSpawner enemiesSpawner;
-
+    [SerializeField] private ParticleSystem explosion;
+    
+    public int Score { get => scoreValue; }
+    
     private Queue<GameObject> _missilesQueue;
     private float _nextTimeToShoot;
     private bool _enableAutoShoot = false;
@@ -78,11 +83,18 @@ public class MissilesEnemyBehaviour : MonoBehaviour
             missile.SetActive(true);
         }
     }
-    
+
     public void ReturnToPool()
     {
+        InstantiateExplosion();
+        
         gameObject.SetActive(false);
         transform.position = enemiesSpawnerPool.position;
         enemiesSpawner.MissilesEnemiesQueue.Enqueue(gameObject);
+    }
+
+    public void InstantiateExplosion()
+    {
+        Instantiate(explosion, transform.position, transform.rotation);
     }
 }

@@ -8,7 +8,7 @@ public struct Timer
     public double duration;
     public bool repeats;
 
-    private double nextTriggerTime;
+    private double _nextTriggerTime;
 
     /// <summary>
     /// Indicates whether the timer has expired and is ready to trigger.
@@ -17,7 +17,7 @@ public struct Timer
     {
         get
         {
-            if (Time.timeAsDouble < nextTriggerTime)
+            if (Time.timeAsDouble < _nextTriggerTime)
             {
                 return false;
             }
@@ -32,5 +32,5 @@ public struct Timer
     /// <summary>
     /// Starts or restarts the timer.
     /// </summary>
-    public void Restart() => nextTriggerTime = Time.timeAsDouble + duration;
+    public void Restart() => _nextTriggerTime = Time.timeAsDouble + duration;
 }
