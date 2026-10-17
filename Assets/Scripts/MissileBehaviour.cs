@@ -12,6 +12,7 @@ public class MissileBehaviour : MonoBehaviour
     [SerializeField] private float speed;
     [SerializeField] private ParticleSystem particleExplosion;
     [SerializeField] private ScoreManager scoreManager;
+    [SerializeField] private bool isEnemyMissile;
     
     private Rigidbody2D _rigidbody;
     private bool _isMoving;
@@ -53,7 +54,15 @@ public class MissileBehaviour : MonoBehaviour
         _isMoving = false;
         transform.position = missilesPool.position;
         gameObject.SetActive(false);
-        missilesSet.MissilesQueue.Enqueue(gameObject);
+
+        if (isEnemyMissile)
+        {
+            missilesSet.EnemyMissilesQueue.Enqueue(gameObject);
+        }
+        else
+        {
+            missilesSet.MissilesQueue.Enqueue(gameObject);
+        }
     }
 
     private void StopMissile()

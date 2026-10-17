@@ -21,7 +21,12 @@ public class Player : MonoBehaviour
     [SerializeField] private InputActionReference spawnAttractionVortexAction;
     [SerializeField] private Slider vortexCooldownBar;
     [SerializeField] private TextMeshProUGUI livesText;
-    
+    [SerializeField] private GameObject gameOverPanel;
+    [SerializeField] private ScoreManager scoreManager;
+    [SerializeField] private TweenBehaviours livesTween;
+
+    private BoxCollider2D _boxCollider2D;
+    private Animation _damageAnimation;
     private float _nextTimeToShoot = 0f;
     private Queue<GameObject> _missilesQueue;
     private Queue<GameObject> _blueVortexQueue;
@@ -31,6 +36,8 @@ public class Player : MonoBehaviour
     
     private void Start()
     {
+        _boxCollider2D = GetComponent<BoxCollider2D>();
+        _damageAnimation = GetComponent<Animation>();
         _missilesQueue = missilesSet.MissilesQueue;
         _blueVortexQueue = blueVortexSet.VortexQueue;
         _redVortexQueue = redVortexSet.VortexQueue;
@@ -120,7 +127,27 @@ public class Player : MonoBehaviour
 
     public void TakeDamage()
     {
+        _damageAnimation.Play();
+        
         LivesLeft--;
         livesText.text = LivesLeft.ToString();
+        livesTween.ScaleDownText();
+        scoreManager.ComboFinished();
+
+        if (LivesLeft <= 0)
+        {
+            Time.timeScale = 0;
+            gameOverPanel.SetActive(true);
+        }
+    }
+    
+    private void DisableCollider()
+    {
+        _boxCollider2D.enabled = false;
+    }
+
+    private void EnableCollider()
+    {
+        _boxCollider2D.enabled = true;
     }
 }

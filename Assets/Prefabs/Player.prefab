@@ -77,6 +77,7 @@ GameObject:
   - component: {fileID: 2004275949040611477}
   - component: {fileID: 1371838153800238674}
   - component: {fileID: 379397996742733739}
+  - component: {fileID: 7939399748482683441}
   m_Layer: 6
   m_Name: Player
   m_TagString: Player
@@ -246,7 +247,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a411a3c4b8bfb5146a06bccfd6c5ebd7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player
-  fireRate: 3
+  LivesLeft: 1000
+  missilesFireRate: 1
+  vortexCooldown: 3
   firePoint: {fileID: 4796553778316951554}
   vortexPoint: {fileID: 6263560885668916636}
   missilesSet: {fileID: 0}
@@ -254,6 +257,10 @@ MonoBehaviour:
   redVortexSet: {fileID: 0}
   spawnRepulsionVortexAction: {fileID: -7233733626813326815, guid: 69b97329431207c4daa23b08c3d23587, type: 3}
   spawnAttractionVortexAction: {fileID: -3716928097354981915, guid: 69b97329431207c4daa23b08c3d23587, type: 3}
+  vortexCooldownBar: {fileID: 0}
+  livesText: {fileID: 0}
+  gameOverPanel: {fileID: 0}
+  scoreManager: {fileID: 0}
 --- !u!114 &1371838153800238674
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -302,3 +309,20 @@ MonoBehaviour:
   distanceFromPlayer: 2
   joystickDeadzone: 0.1
   rotationSpeed: 17
+--- !u!111 &7939399748482683441
+Animation:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8188571219179108060}
+  m_Enabled: 1
+  serializedVersion: 4
+  m_Animation: {fileID: 7400000, guid: 7b8dac89b0b056449b319d263ebf124d, type: 2}
+  m_Animations:
+  - {fileID: 7400000, guid: 7b8dac89b0b056449b319d263ebf124d, type: 2}
+  m_WrapMode: 0
+  m_PlayAutomatically: 0
+  m_AnimatePhysics: 0
+  m_UpdateMode: 0
+  m_CullingType: 0

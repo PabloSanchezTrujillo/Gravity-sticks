@@ -186,6 +186,8 @@ MonoBehaviour:
   missilesSet: {fileID: 0}
   speed: 6
   particleExplosion: {fileID: 8080261753519536154}
+  scoreManager: {fileID: 0}
+  isEnemyMissile: 1
 --- !u!1 &7660586759920599941
 GameObject:
   m_ObjectHideFlags: 0

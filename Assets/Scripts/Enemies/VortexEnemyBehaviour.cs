@@ -89,7 +89,7 @@ public class VortexEnemyBehaviour : MonoBehaviour, IEnemy
         InstantiateExplosion();
         gameObject.SetActive(false);
         transform.position = enemiesSpawnerPool.position;
-        enemiesSpawner.MissilesEnemiesQueue.Enqueue(gameObject);
+        enemiesSpawner.VortexEnemiesQueue.Enqueue(gameObject);
     }
 
     public void InstantiateExplosion()

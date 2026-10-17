@@ -1,16 +1,20 @@
 using System;
 using TMPro;
+using Unity.Collections.Tests.CoreCLR.TestJobs;
 using UnityEngine;
 
 public class ScoreManager : MonoBehaviour
 {
     [SerializeField] private double SecondsToFinishCombo;
+    [SerializeField] private TweenBehaviours comboMultiplierTween;
+    [SerializeField] private TweenBehaviours scoreTween;
+    [SerializeField] private TweenBehaviours livesTween;
     [SerializeField] private TextMeshProUGUI scoreText;
     [SerializeField] private TextMeshProUGUI comboText;
 
     public long TotalScore { get; private set; } = 0;
     public long ComboScore { get; private set; } = 0;
-    public long Combo { get; private set; } = 0;
+    public long ComboMultiplier { get; private set; } = 0;
     
     private Timer _comboTimer;
 
@@ -31,25 +35,30 @@ public class ScoreManager : MonoBehaviour
     public void AddToCombo(int enemyAddScore)
     {
         ComboScore += enemyAddScore;
-        Combo++;
-        comboText.text = $"x{Combo.ToString()}";
+        ComboMultiplier++;
+        comboText.text = $"x{ComboMultiplier.ToString()}";
+        comboMultiplierTween.ScaleUpText();
         
         _comboTimer.Restart();
     }
 
-    private void ComboFinished()
+    public void ComboFinished()
     {
-        ComboScore *= Combo;
+        ComboScore *= ComboMultiplier;
         AddToTotalScore(ComboScore);
         
-        Combo = 0;
+        ComboMultiplier = 0;
         ComboScore = 0;
-        comboText.text = $"x{Combo.ToString()}";
+        comboText.text = $"x{ComboMultiplier.ToString()}";
+        comboMultiplierTween.ResetTextScale();
+        
+        _comboTimer.Restart();
     }
 
     private void AddToTotalScore(long score)
     {
         TotalScore += score;
         scoreText.text = TotalScore.ToString();
+        scoreTween.PunchOutText();
     }
 }

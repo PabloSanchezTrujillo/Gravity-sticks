@@ -185,7 +185,9 @@ MonoBehaviour:
   missilesPool: {fileID: 0}
   missilesSet: {fileID: 0}
   speed: 6
-  particleExplosion: {fileID: 0}
+  particleExplosion: {fileID: 8080261753519536154}
+  scoreManager: {fileID: 0}
+  isEnemyMissile: 0
 --- !u!1 &7660586759920599941
 GameObject:
   m_ObjectHideFlags: 0
@@ -417,5 +419,10 @@ PrefabInstance:
 --- !u!4 &8080261753519536153 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6192724089161036652, guid: e17d9a3f04750764c8c0a7a0461e4c3b, type: 3}
+  m_PrefabInstance: {fileID: 2725279204479748981}
+  m_PrefabAsset: {fileID: 0}
+--- !u!198 &8080261753519536154 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 6192724089161036655, guid: e17d9a3f04750764c8c0a7a0461e4c3b, type: 3}
   m_PrefabInstance: {fileID: 2725279204479748981}
   m_PrefabAsset: {fileID: 0}

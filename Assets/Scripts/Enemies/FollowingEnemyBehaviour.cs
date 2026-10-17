@@ -19,16 +19,16 @@ public class FollowingEnemyBehaviour : MonoBehaviour, IEnemy
     public int Score { get => scoreValue; }
     
     private Rigidbody2D _rigidbody2D;
+    private BoxCollider2D _boxCollider2D;
     private Transform _playerTransform;
     private Animation _pulseAnimation;
-    private SpriteRenderer _spriteRenderer;
 
     private void Awake()
     {
         _rigidbody2D = GetComponent<Rigidbody2D>();
+        _boxCollider2D = GetComponent<BoxCollider2D>();
         _playerTransform = GameObject.FindWithTag("Player").transform;
         _pulseAnimation = GetComponent<Animation>();
-        _spriteRenderer = GetComponent<SpriteRenderer>();
     }
 
     // Update is called once per frame

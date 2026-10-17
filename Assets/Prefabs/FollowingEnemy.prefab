@@ -348,7 +348,6 @@ Animation:
   serializedVersion: 4
   m_Animation: {fileID: 7400000, guid: 94f7bc806f84414459ed667199599d29, type: 2}
   m_Animations:
-  - {fileID: 0}
   - {fileID: 7400000, guid: 94f7bc806f84414459ed667199599d29, type: 2}
   m_WrapMode: 0
   m_PlayAutomatically: 0
