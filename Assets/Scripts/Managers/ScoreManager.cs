@@ -1,6 +1,8 @@
 using System;
+using System.IO;
 using TMPro;
 using Unity.Collections.Tests.CoreCLR.TestJobs;
+using UnityEditor;
 using UnityEngine;
 
 public class ScoreManager : MonoBehaviour
@@ -11,10 +13,11 @@ public class ScoreManager : MonoBehaviour
     [SerializeField] private TweenBehaviours livesTween;
     [SerializeField] private TextMeshProUGUI scoreText;
     [SerializeField] private TextMeshProUGUI comboText;
+    [SerializeField] private TextAsset scoresFile;
 
-    public long TotalScore { get; private set; } = 0;
-    public long ComboScore { get; private set; } = 0;
-    public long ComboMultiplier { get; private set; } = 0;
+    public long TotalScore { get; private set; }
+    public long ComboScore { get; private set; }
+    public long ComboMultiplier { get; private set; }
     
     private Timer _comboTimer;
 
@@ -44,8 +47,7 @@ public class ScoreManager : MonoBehaviour
 
     public void ComboFinished()
     {
-        ComboScore *= ComboMultiplier;
-        AddToTotalScore(ComboScore);
+        AddToTotalScore(ComboScore * ComboMultiplier);
         
         ComboMultiplier = 0;
         ComboScore = 0;

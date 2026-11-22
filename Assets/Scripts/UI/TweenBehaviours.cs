@@ -24,9 +24,8 @@ public class TweenBehaviours : MonoBehaviour
     {
         Vector2 newScale = currentScale + new Vector2(scalingFactor, scalingFactor);
         float randomRot = Random.Range(-maxRotationAngle, maxRotationAngle);
-        Vector3 rotation = new Vector3(0, 0, randomRot);
         
-        LeanTween.scale(rectTransform, newScale, normalTween).setEase(tweenType);
+        LeanTween.scale(rectTransform, newScale, normalTween).setEase(tweenType).setEaseShake();
         LeanTween.rotateZ(gameObject, randomRot, quickTween);
         
         currentScale = rectTransform.localScale;

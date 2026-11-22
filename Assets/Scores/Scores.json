@@ -1,0 +1,40 @@
+{
+    "Scores": [
+        {
+            "Player": "ABC",
+            "Score": 1593
+        },
+        {
+            "Player": "EFF",
+            "Score": 1843
+        },
+        {
+            "Player": "PAB",
+            "Score": 2349
+        },
+        {
+            "Player": "AAA",
+            "Score": 1700
+        },
+        {
+            "Player": "AAA",
+            "Score": 800
+        },
+        {
+            "Player": "AAA",
+            "Score": 12500
+        },
+        {
+            "Player": "AAA",
+            "Score": 16600
+        },
+        {
+            "Player": "AAA",
+            "Score": 3200
+        },
+        {
+            "Player": "AAA",
+            "Score": 37800
+        }
+    ]
+}
