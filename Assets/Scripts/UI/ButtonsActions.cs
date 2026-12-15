@@ -1,3 +1,5 @@
+using System.IO;
+using UnityEditor;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.SceneManagement;
@@ -8,12 +10,13 @@ public class ButtonsActions : MonoBehaviour,  IPointerEnterHandler, IPointerExit
     [SerializeField] private GameObject highscoresCanvas;
     [SerializeField] private float scalingFactor;
     [SerializeField] private float scalingTime;
+    [SerializeField] private SaveScoreManager saveScoreManager;
 
-    private LTDescr _leanTweenScaling;
+    private LTDescr leanTweenScaling;
     
     public void OnPointerEnter(PointerEventData eventData)
     {
-        _leanTweenScaling = LeanTween.scale(buttonText, new Vector2(scalingFactor, scalingFactor), scalingTime)
+        leanTweenScaling = LeanTween.scale(buttonText, new Vector2(scalingFactor, scalingFactor), scalingTime)
             .setEase(LeanTweenType.linear)
             .setLoopPingPong()
             .setIgnoreTimeScale(true);
@@ -21,7 +24,7 @@ public class ButtonsActions : MonoBehaviour,  IPointerEnterHandler, IPointerExit
 
     public void OnPointerExit(PointerEventData eventData)
     {
-        _leanTweenScaling?.reset();
+        leanTweenScaling?.reset();
         
         LeanTween.scale(buttonText, new Vector2(1, 1), 0.1f)
             .setEase(LeanTweenType.linear)
@@ -32,12 +35,16 @@ public class ButtonsActions : MonoBehaviour,  IPointerEnterHandler, IPointerExit
     {
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
         Time.timeScale = 1;
+        
+        SaveScoreManager.Instance.SaveScore();
     }
     
     public void ExitToMenu()
     {
         SceneManager.LoadScene(0);
         Time.timeScale = 1;
+        
+        SaveScoreManager.Instance.SaveScore();
     }
     
     public void PlayGame()

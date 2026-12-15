@@ -1,12 +1,10 @@
-using System;
-using System.IO;
 using TMPro;
-using Unity.Collections.Tests.CoreCLR.TestJobs;
-using UnityEditor;
 using UnityEngine;
 
 public class ScoreManager : MonoBehaviour
 {
+    public static ScoreManager Instance { get; private set; }
+    
     [SerializeField] private double SecondsToFinishCombo;
     [SerializeField] private TweenBehaviours comboMultiplierTween;
     [SerializeField] private TweenBehaviours scoreTween;
@@ -16,15 +14,31 @@ public class ScoreManager : MonoBehaviour
     [SerializeField] private TextAsset scoresFile;
 
     public long TotalScore { get; private set; }
-    public long ComboScore { get; private set; }
-    public long ComboMultiplier { get; private set; }
+    private long ComboScore { get; set; }
+    private long ComboMultiplier { get; set; }
     
     private Timer _comboTimer;
-
+    
     private void Awake()
     {
+        // Si ya existe otra instancia, esta sobra: se destruye
+        if (Instance != null && Instance != this)
+        {
+            Destroy(gameObject);
+            return;
+        }
+        
+        Instance = this;
+
         _comboTimer.duration = SecondsToFinishCombo;
         _comboTimer.repeats = false;
+    }
+
+    private void OnDestroy()
+    {
+        // Limpia la referencia si se destruye la instancia activa
+        if (Instance == this)
+            Instance = null;
     }
 
     private void Update()

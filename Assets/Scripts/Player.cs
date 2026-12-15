@@ -4,10 +4,12 @@ using System.IO;
 using System.Runtime.CompilerServices;
 using TMPro;
 using Unity.Collections.Tests.CoreCLR.TestJobs;
+using Unity.InferenceEngine.Tokenization;
 using UnityEditor;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.UI;
+using Encoding = System.Text.Encoding;
 
 public class Player : MonoBehaviour
 {
@@ -24,9 +26,7 @@ public class Player : MonoBehaviour
     [SerializeField] private Slider vortexCooldownBar;
     [SerializeField] private TextMeshProUGUI livesText;
     [SerializeField] private GameObject gameOverPanel;
-    [SerializeField] private ScoreManager scoreManager;
     [SerializeField] private TweenBehaviours livesTween;
-    [SerializeField] private TextAsset scoresFile;
     
     private BoxCollider2D _boxCollider2D;
     private Animation _damageAnimation;
@@ -135,14 +135,12 @@ public class Player : MonoBehaviour
         LivesLeft--;
         livesText.text = LivesLeft.ToString();
         livesTween.ScaleDownText();
-        scoreManager.ComboFinished();
+        ScoreManager.Instance.ComboFinished();
 
         if (LivesLeft <= 0)
         {
             Time.timeScale = 0;
             gameOverPanel.SetActive(true);
-            
-            SaveScore();
         }
     }
     
@@ -154,24 +152,5 @@ public class Player : MonoBehaviour
     private void EnableCollider()
     {
         _boxCollider2D.enabled = true;
-    }
-
-    private void SaveScore()
-    {
-        ScoreEntry scoreEntry = new()
-        {
-            Player = "AAA",
-            Score = scoreManager.TotalScore
-        };
-        
-        string rawJson = scoresFile.text;
-        ScoreListWrapper wrapper = JsonUtility.FromJson<ScoreListWrapper>(rawJson);
-        wrapper.Scores.Add(scoreEntry);
-        
-        string filePath = AssetDatabase.GetAssetPath(scoresFile);
-        string json = JsonUtility.ToJson(wrapper, true);
-        File.WriteAllText(filePath, json);
-        
-        AssetDatabase.ImportAsset(filePath);
     }
 }

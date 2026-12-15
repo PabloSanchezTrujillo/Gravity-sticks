@@ -11,7 +11,6 @@ public class MissileBehaviour : MonoBehaviour
     [SerializeField] private MissilesSet missilesSet;
     [SerializeField] private float speed;
     [SerializeField] private ParticleSystem particleExplosion;
-    [SerializeField] private ScoreManager scoreManager;
     [SerializeField] private bool isEnemyMissile;
     
     private Rigidbody2D _rigidbody;
@@ -82,7 +81,7 @@ public class MissileBehaviour : MonoBehaviour
         enemy.ReturnToPool();
         
         // Score behaviour
-        scoreManager.AddToCombo(enemy.Score);
+        ScoreManager.Instance.AddToCombo(enemy.Score);
         
         yield return new WaitForSeconds(particleExplosion.main.duration);
         ReturnToPool();
